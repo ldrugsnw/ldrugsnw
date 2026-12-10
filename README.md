@@ -26,7 +26,7 @@
 | Project | Description | Stack |
 |---|---|---|
 | 🪖 **[Airforce Calendar](https://github.com/ldrugsnw/airforce_calandar)** | A mobile-friendly leave management service for ROK Air Force personnel | React · TypeScript |
-| 🔎 **[PDF-RAG-Lab](https://github.com/ldrugsnw/pdf-rag-lab)** | A PDF question-answering pipeline built from scratch with retrieval and reranking evaluation | Python · OpenAI API |
+| 🔎 **[PDF-RAG-Lab](https://github.com/ldrugsnw/pdf-rag-lab)** | Built a PDF Q&A pipeline from scratch with page-by-page parsing and overlapping chunks. Measured how LLM reranking changed retrieval quality using Hit@3 and MRR. | Python |
 | 🖼️ **[Image Compressor](https://github.com/ldrugsnw/image_compressor)** | Compress images toward a target file size | FastAPI · React · Pillow |
 | 📰 **[Stock News Analyzer](https://github.com/ldrugsnw/stock_news_analyze)** | Analyze financial news sentiment and importance using AI | Python · Gemini · RSS |
 | 🧠 **[From Scratch LLM](https://github.com/ldrugsnw/from_scratch_LLM)** | Learning language models by implementing core concepts | Python · PyTorch |
